@@ -1,0 +1,8 @@
+data/
+checkpoints/
+*.safetensors
+*.pt
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+wandb/
